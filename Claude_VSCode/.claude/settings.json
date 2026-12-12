@@ -1,0 +1,16 @@
+{
+    "model": "claude-haiku-4-5",
+    "enabledMcpjsonServers": ["ddg-search", "claude-code-docs"],
+    "hooks": {
+        "PreToolUse": [
+            {
+                "hooks" : [
+                    {
+                        "type": "command",
+                        "command" : "python .claude/hooks_scripts/pre_script.py"
+                    }
+                ]
+            }
+        ]
+    }
+}
